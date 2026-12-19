@@ -17,6 +17,7 @@ export default function Navbar({ currentPage = "Home" }) {
   const mobileServices = [
     { title: "Voice AI Agents", link: "/services/voice-ai" },
     { title: "Custom AI Agents", link: "/services/custom-software" },
+    { title: "WhatsApp Business Automation", link: "/services/whatsapp-automation" },
     { title: "Automation & RPA", link: "/services/automation" },
     { title: "Custom AI Software", link: "/services/custom-software" },
     { title: "UI/UX Design", link: "/services/ui-ux-design" },

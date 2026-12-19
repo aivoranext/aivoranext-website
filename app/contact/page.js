@@ -472,6 +472,10 @@ export default function ContactPage() {
                         </motion.div>
                       )}
 
+                      <p className="text-sm text-gray-400">
+                        We use these details to respond to your enquiry. Read our{" "}
+                        <a href="/privacy" target="_blank" rel="noopener noreferrer" className="text-blue-300 underline">Privacy Policy</a>.
+                      </p>
                       {/* Submit Button */}
                       <motion.button
                         whileHover={{ scale: 1.02 }}

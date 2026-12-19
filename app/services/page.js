@@ -8,6 +8,7 @@ import {
   ArrowRight,
   Phone,
   Bot,
+  MessageCircle,
   Workflow,
   Database,
   Brain,
@@ -94,6 +95,14 @@ const servicesData = [
       "Guardrails"
     ],
     link: "/services/custom-software",
+    gradient: BLUE_GRADIENT
+  },
+  {
+    icon: MessageCircle,
+    title: "WhatsApp Business Automation",
+    description: "Plan a pilot for customer questions and order updates with a clear handover to your support team.",
+    features: ["Customer enquiries", "Order updates", "CRM integration", "Agent handover", "Opt-out handling", "Message templates"],
+    link: "/services/whatsapp-automation",
     gradient: BLUE_GRADIENT
   },
   {

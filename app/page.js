@@ -610,6 +610,17 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-7xl px-6 py-10">
+        <Link href="/services/whatsapp-automation" className="group flex items-center justify-between gap-5 border-y border-white/15 py-10 text-white">
+          <div>
+            <p className="mb-3 text-sm uppercase tracking-widest text-blue-400">Customer messaging</p>
+            <h2 className="text-3xl font-semibold md:text-4xl">WhatsApp Business Automation</h2>
+            <p className="mt-3 max-w-xl text-gray-300">Explore a pilot for order updates, common questions and handover to your support team.</p>
+          </div>
+          <ArrowRight aria-hidden="true" className="shrink-0 text-blue-400 transition-transform group-hover:translate-x-1" />
+        </Link>
+      </section>
+
       {/* Services Section with Stats */}
       <section className="relative py-24 px-6">
         <div className="max-w-7xl mx-auto">
