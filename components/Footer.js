@@ -11,6 +11,7 @@ const footerSections = {
     title: "Services",
     links: [
       { name: "Voice AI Agents", href: "/services/voice-ai" },
+      { name: "WhatsApp Automation", href: "/services/whatsapp-automation" },
       { name: "Workflow Automation", href: "/services/automation" },
       { name: "Custom AI Software", href: "/services/custom-software" },
       { name: "Staff Augmentation", href: "/services/staff-augmentation" },
