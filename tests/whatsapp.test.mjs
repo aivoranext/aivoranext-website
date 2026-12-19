@@ -7,8 +7,8 @@ function fixture() {
   const env = {
     META_VERIFY_TOKEN: "verify", META_CLIENT_BUSINESS_ID: "123",
     META_SYSTEM_USER_TOKEN: "system", META_APP_SECRET: "secret",
-    UPSTASH_REDIS_REST_URL: "https://example.upstash.io",
-    UPSTASH_REDIS_REST_TOKEN: "db",
+    KV_REST_API_URL: "https://example.upstash.io",
+    KV_REST_API_TOKEN: "db",
     WA_EXCHANGE_SECRET: randomBytes(32).toString("hex"),
     WA_ENCRYPTION_KEY: randomBytes(32).toString("base64"),
   };
@@ -16,7 +16,7 @@ function fixture() {
   const state = { owner: "123", success: true, db, calls, env };
   const sign = data => createHmac("sha256", env.META_APP_SECRET).update(data).digest("hex");
   const api = whatsapp(env, async (url, opts) => {
-    if (url === env.UPSTASH_REDIS_REST_URL) {
+    if (url === env.KV_REST_API_URL) {
       const [cmd, key, value, ...args] = JSON.parse(opts.body);
       let result;
       if (cmd === "SET") {
