@@ -2,7 +2,7 @@ import Link from "next/link";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
 
-export default function InformationPage({ title, intro, sections, service = false }) {
+export default function InformationPage({ title, intro, sections, updated, service = false }) {
   return (
     <div className="min-h-screen bg-[#050505] text-white">
       <Navbar currentPage={service ? "Services" : ""} />
@@ -11,6 +11,7 @@ export default function InformationPage({ title, intro, sections, service = fals
           {service ? "Services / Customer messaging" : "AivoraNext / Legal"}
         </p>
         <h1 className="mt-6 text-4xl font-semibold tracking-tight md:text-6xl">{title}</h1>
+        {updated && <p className="mt-4 text-sm text-gray-400">Last updated {updated}</p>}
         <p className="mb-12 mt-6 max-w-2xl text-xl leading-8 text-gray-300">{intro}</p>
         {sections.map(([heading, body]) => (
           <section key={heading} className="grid gap-4 border-t border-white/15 py-8 md:grid-cols-3 md:gap-8">
